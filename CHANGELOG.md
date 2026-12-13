@@ -1,3 +1,6 @@
+### 2026/12/09
+Version "3.0.35" - Fix KeyError ('commBaudRate' and any other missing keys) in GetInverterSettingsData by using safe dict.get() lookups so solarSell and other settings continue syncing.
+
 ### 2026/06/20
 Version "3.0.34" - Added flow endpoint which exposes more entities including [Home Load Power] and [Smart Laod Power]
 List of data points --> custCode,protocolIdentifier,meterCode,pvPower,battPower,battPower2,gridOrMeterPower,loadOrEpsPower,genPower,minPower,soc,smartLoadPower,upsLoadPower,homeLoadPower,chargePilePower,pvTo,toLoad,toSmartLoad,toUpsLoad,toHomeLoad,toGrid,toBat,batTo,gridTo,genTo,minTo,toChargePile,existsGen,existsMin,existsGrid,genOn,microOn,existsMeter,bmsCommFaultFlag,existsThreeLoad,existsSmartLoad,existsChargePile,existThinkPower,time
